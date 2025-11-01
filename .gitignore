@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+package-lock.json
+backend/node_modules/
+frontend/node_modules/
+backend/package-lock.json
+frontend/package-lock.json
+
+# Environment variables
+backend/.env
+frontend/.env
+backend/.env.local
+frontend/.env.local
+
+# Logs
+*.log
+npm-debug.log*
+backend/logs/
+frontend/logs/
+backend/logs/*.log
+frontend/logs/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+backend/.DS_Store
+frontend/.DS_Store
+backend/Thumbs.db
+frontend/Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+backend/.vscode/
+frontend/.vscode/
+backend/.idea/
+frontend/.idea/
+backend/*.swp
+frontend/*.swp
+backend/*.swo
+frontend/*.swo
+
+# Build output
+build/
+dist/
+backend/build/
+frontend/build/
+backend/dist/
+frontend/dist/
+
+# Test coverage
+coverage/
+backend/coverage/
+frontend/coverage/
+
+# FAISS index
+backend/storage/faiss_index/*
+!backend/storage/faiss_index/.gitkeep
